@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Services | Dr. Ariful Rahman, MD</title>
+  <meta name="description" content="Personal portfolio website of Dr. Ariful Rahman, Senior Consultant Cardiologist & Internal Medicine Specialist." />
+  <link rel="icon" type="image/svg+xml" href="assets/images/favicon.svg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="assets/css/style.css" />
+</head>
+<body>
+  <!-- Navigation -->
+  <header class="navbar">
+    <div class="container nav-inner">
+      <a href="index.html" class="brand">
+        <div class="brand-icon">+</div>
+        <span>Dr. Ariful Rahman<small>MBBS, FCPS, MD (Cardiology)</small></span>
+      </a>
+      <button class="nav-toggle" id="navToggle" aria-label="Toggle menu" aria-expanded="false">☰</button>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="index.html" >Home</a></li>
+        <li><a href="about.html" >About</a></li>
+        <li><a href="services.html" class="active">Services</a></li>
+        <li><a href="blog.html" >Health Blog</a></li>
+        <li><a href="appointment.html"  class="btn btn-primary" style="color:#fff; padding:10px 20px;">Book Appointment</a></li>
+      </ul>
+    </div>
+  </header>
+
+  
+  <section class="page-header">
+    <div class="container">
+      <h1>Medical Services &amp; Treatments</h1>
+      <p>Filter by care category to explore consultations, diagnostics, and preventive health programs.</p>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container">
+      <div class="filter-bar">
+        <div class="filter-pills">
+          <button class="pill-btn active" data-filter="all">All Services</button>
+          <button class="pill-btn" data-filter="cardiology">Cardiology</button>
+          <button class="pill-btn" data-filter="medicine">Internal Medicine</button>
+          <button class="pill-btn" data-filter="diagnostics">Diagnostics</button>
+          <button class="pill-btn" data-filter="telemedicine">Telemedicine</button>
+        </div>
+      </div>
+
+      <div class="grid-3">
+        <div class="card" data-category="cardiology">
+          <div class="icon-box">❤️</div>
+          <h3>Preventive Cardiac Checkup</h3>
+          <p>Comprehensive heart risk profiling, lipid management, and early intervention planning.</p>
+        </div>
+        <div class="card" data-category="cardiology">
+          <div class="icon-box">🫀</div>
+          <h3>Chest Pain &amp; Arrhythmia</h3>
+          <p>Evaluation of palpitations, shortness of breath, coronary artery disease, and heart failure.</p>
+        </div>
+        <div class="card" data-category="medicine">
+          <div class="icon-box">🩺</div>
+          <h3>Hypertension Management</h3>
+          <p>Targeted blood pressure optimization with minimal side effects and home tracking plans.</p>
+        </div>
+        <div class="card" data-category="medicine">
+          <div class="icon-box">🧬</div>
+          <h3>Diabetes &amp; Thyroid Care</h3>
+          <p>Integrated management of Type 2 diabetes, metabolic syndrome, and thyroid disorders.</p>
+        </div>
+        <div class="card" data-category="diagnostics">
+          <div class="icon-box">📈</div>
+          <h3>ECG, Echo &amp; ETT Review</h3>
+          <p>Detailed diagnostic reporting and second opinions on cardiac imaging and lab work.</p>
+        </div>
+        <div class="card" data-category="telemedicine">
+          <div class="icon-box">💻</div>
+          <h3>Online Video Consultation</h3>
+          <p>Secure video follow-ups, report reviews, and digital prescriptions from the comfort of home.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Consultation Fees & Schedule -->
+  <section class="section section-alt">
+    <div class="container">
+      <div class="section-header center">
+        <span class="badge">Transparent Info</span>
+        <h2>Consultation Fees &amp; Chamber Schedule (Demo)</h2>
+      </div>
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>Consultation Type</th>
+              <th>Days</th>
+              <th>Hours</th>
+              <th>Demo Fee</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td><strong>New Patient (In-Person)</strong></td>
+              <td>Saturday – Thursday</td>
+              <td>4:00 PM – 9:00 PM</td>
+              <td>$30 / ৳1,000</td>
+            </tr>
+            <tr>
+              <td><strong>Follow-Up Visit (Within 30 Days)</strong></td>
+              <td>Saturday – Thursday</td>
+              <td>4:00 PM – 9:00 PM</td>
+              <td>$20 / ৳700</td>
+            </tr>
+            <tr>
+              <td><strong>Online Video Consultation</strong></td>
+              <td>Sunday – Thursday</td>
+              <td>10:00 AM – 1:00 PM</td>
+              <td>$25 / ৳800</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+
+  <!-- Patient FAQ Accordion -->
+  <section class="section">
+    <div class="container">
+      <div class="section-header center">
+        <span class="badge">Patient FAQs</span>
+        <h2>Frequently Asked Questions</h2>
+      </div>
+      <div class="faq-list">
+        <div class="faq-item open">
+          <button class="faq-question">What should I bring to my first appointment?<span class="faq-icon">+</span></button>
+          <div class="faq-answer">Please bring any previous prescriptions, recent blood test or ECG reports, and a list of medications or supplements you currently take.</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-question">How do online video consultations work?<span class="faq-icon">+</span></button>
+          <div class="faq-answer">Once you book an online slot, you receive a confirmation message with a video call link. After the consultation, a signed digital prescription is sent to your email or phone.</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-question">Can I reschedule my appointment?<span class="faq-icon">+</span></button>
+          <div class="faq-answer">Yes, appointments can be rescheduled up to 4 hours before the scheduled slot by contacting the clinic front desk.</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div>
+          <a href="index.html" class="brand" style="color:#fff; margin-bottom:14px;">
+            <div class="brand-icon">+</div>
+            <span>Dr. Ariful Rahman<small style="color:#94A3B8;">Cardiology &amp; Internal Medicine</small></span>
+          </a>
+          <p style="font-size:0.93rem; color:#94A3B8;">Providing compassionate, evidence-based cardiac and internal medicine care with modern diagnostics and personalized treatment plans.</p>
+        </div>
+        <div>
+          <h4>Quick Links</h4>
+          <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About &amp; Credentials</a></li>
+            <li><a href="services.html">Medical Services</a></li>
+            <li><a href="blog.html">Health Articles</a></li>
+            <li><a href="appointment.html">Book Appointment</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Chamber Hours</h4>
+          <ul>
+            <li>Sat – Thu: 4:00 PM – 9:00 PM</li>
+            <li>Online Telemedicine: 10 AM – 1 PM</li>
+            <li>Friday: Closed (Emergency Only)</li>
+          </ul>
+        </div>
+        <div>
+          <h4>Contact (Demo)</h4>
+          <ul>
+            <li>MedCare Diagnostic Center, Suite 402</li>
+            <li>Phone: +880 1700-000000</li>
+            <li>Email: contact@drariful-demo.com</li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <span>© 2026 Dr. Ariful Rahman. Demo Portfolio Template.</span>
+        <span>Designed for easy customization &amp; hosting</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="assets/js/main.js"></script>
+</body>
+</html>
