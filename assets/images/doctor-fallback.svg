@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 720">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#CCFBF1"/>
+      <stop offset="100%" stop-color="#E0F2FE"/>
+    </linearGradient>
+  </defs>
+  <rect width="600" height="720" fill="url(#bg)"/>
+  <circle cx="300" cy="245" r="95" fill="#0F766E" opacity="0.18"/>
+  <circle cx="300" cy="240" r="78" fill="#115E59"/>
+  <path d="M135 640 C135 470 205 390 300 390 C395 390 465 470 465 640 Z" fill="#FFFFFF"/>
+  <path d="M250 395 L300 500 L350 395" fill="none" stroke="#0F766E" stroke-width="14" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="300" cy="520" r="18" fill="#0F766E"/>
+  <text x="300" y="685" text-anchor="middle" font-family="sans-serif" font-size="22" font-weight="600" fill="#0F766E">Dr. Ariful Rahman — Demo Photo</text>
+</svg>
